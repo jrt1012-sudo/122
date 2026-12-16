@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>夢遊赤壁：月下國文奇遇</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&display=swap">
+<style>
+:root{--s1:#fdeaf3;--s2:#e6e0ff;--s3:#cfe8ff;--ink:#3b3350;--mut:#7d7494;--card:rgba(255,255,255,.68);--line:rgba(150,130,200,.38);--acc:#8d5cd0;--acc2:#e58ab4;--ok:#3f8f7e;--no:#c4547a;--glow:#ffe6a0;--moon:#fff6d6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--s1:#17123a;--s2:#33256b;--s3:#6a3d8c;--ink:#f1ebff;--mut:#bbb0dc;--card:rgba(255,255,255,.09);--line:rgba(200,180,255,.3);--acc:#c3a2ff;--acc2:#ff9ec8;--ok:#8fe0cf;--no:#ff9eb6;color-scheme:dark}}
+:root[data-theme="dark"]{--s1:#17123a;--s2:#33256b;--s3:#6a3d8c;--ink:#f1ebff;--mut:#bbb0dc;--card:rgba(255,255,255,.09);--line:rgba(200,180,255,.3);--acc:#c3a2ff;--acc2:#ff9ec8;--ok:#8fe0cf;--no:#ff9eb6;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);background:var(--s2);background:linear-gradient(180deg,var(--s1),var(--s2) 55%,var(--s3)) fixed;font:17px/1.9 "Noto Serif TC","Songti TC","PMingLiU",serif;overflow-x:hidden}
+.stars{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 12% 18%,#fff9,transparent),radial-gradient(1.5px 1.5px at 78% 12%,#fff9,transparent),radial-gradient(2px 2px at 40% 34%,#fff8,transparent),radial-gradient(1.5px 1.5px at 90% 48%,#fff8,transparent),radial-gradient(2px 2px at 24% 70%,#fff7,transparent),radial-gradient(1.5px 1.5px at 66% 82%,#fff7,transparent);animation:tw 5s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.35}to{opacity:1}}
+main{position:relative;max-width:680px;margin:0 auto;padding:26px 16px 56px}
+.moon{width:74px;height:74px;border-radius:50%;margin:0 auto 6px;background:radial-gradient(circle at 35% 35%,#fff,var(--moon) 55%,#f5dc9a);box-shadow:0 0 36px 10px var(--glow);animation:fl 6s ease-in-out infinite alternate}
+@keyframes fl{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+h1{text-align:center;font-weight:600;letter-spacing:.3em;font-size:1.6rem;margin:.3em 0 0}
+.sub{text-align:center;color:var(--mut);margin:0 0 14px;font-size:.92rem;letter-spacing:.1em}
+.prog{text-align:center;font-size:1.3rem;letter-spacing:.5em;color:var(--acc2);margin-bottom:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin-bottom:14px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 8px 30px rgba(120,90,200,.15)}
+.story{font-size:1rem}
+.story i{color:var(--acc);font-style:normal}
+.line{font-size:1.15rem;text-align:center;color:var(--acc);margin:4px 0 10px;letter-spacing:.08em}
+.opt{display:block;width:100%;margin:8px 0;padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:.2s}
+.opt:hover:not(:disabled){border-color:var(--acc);box-shadow:0 0 14px var(--acc2)}
+.opt.ok{background:var(--ok);color:#fff;border-color:transparent}
+.opt.no{opacity:.5;border-color:var(--no);text-decoration:line-through}
+.fb{min-height:1.9em;color:var(--mut);font-size:.95rem;margin-top:6px}
+.btn{padding:9px 22px;border:0;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font:inherit;cursor:pointer;margin-top:8px;box-shadow:0 4px 16px rgba(180,110,220,.4)}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.row{display:flex;gap:10px}.row .opt{text-align:center}
+.cardq{font-size:1.5rem;text-align:center;letter-spacing:.2em;margin:6px 0 0}
+.d{text-align:center;color:var(--mut);margin-bottom:6px}
+.ord{position:relative}
+.ord .opt{padding-left:44px}
+.ord .n{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:var(--acc);color:#fff;font-size:.8rem;line-height:24px;text-align:center}
+.shake{animation:sh .35s}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.recap{color:var(--mut);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<main>
+<div class="moon"></div>
+<h1>夢遊赤壁</h1>
+<p class="sub">月下國文奇遇 · 蘇軾〈赤壁賦〉〈定風波〉× 莊子</p>
+<div class="prog" id="prog"></div>
+<div class="card story" id="story"></div>
+<div class="card" id="game"></div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const STORY=[
+"夜讀至倦，你伏在書桌上睡去。再睜眼時，窗外是一江碎銀，月光像霧一樣漫過來。一葉小舟停在岸邊，舟上的人回頭微笑：「壬戌之秋，七月既望——客官，上船吧。」他是蘇子。要與他同遊，得先讀懂江上的每一個字。",
+"舟行江心，蘇子取酒吟歌，客人卻吹起洞簫，簫聲幽幽，江面也跟著暗了幾分。蘇子輕輕一笑：「你看這江水與明月，是變，還是不變？」星光飄落在你的掌心，等你替他們分類。",
+"夜深了，風也靜了。回想今夜的舟行，從歡笑到感傷，又從感傷到釋然，每一段心情都像一盞燈。把它們依序排好，這片夢境就會為你亮起最後的光。",
+"燈火將熄時，一隻蝴蝶栩栩然飛過船舷，停在你的肩上。蝶翼輕震，竟化作一位白髮老者：「我是莊周。方才夢見自己是蝴蝶，不知是周之夢為蝶，還是蝶之夢為周？」他望向蘇子，笑而不語。原來蘇子的心事，早就在他的書裡了。",
+"蝶影散去，夢境忽然落起雨來，穿林打葉，聲聲入耳。雨中，蘇子披著一件蓑衣，拄著竹杖，同行的人狼狽躲雨，他卻慢慢走著。「那是同一年的春天，」他回頭笑道，「在我去赤壁之前。」"
+];
+const DQ=[
+{l:"莫聽穿林打葉聲，何妨吟嘯且徐行",q:"「何妨吟嘯且徐行」表現怎樣的態度？",o:["不被風雨左右，從容而行","停下腳步躲雨等晴","抱怨雨具被帶走"],a:0,e:"同行的人狼狽躲雨，蘇軾卻邊吟邊走。雨聲不必理會，是他面對外在風波時的選擇。"},
+{l:"竹杖芒鞋輕勝馬，誰怕？一蓑煙雨任平生",q:"「一蓑煙雨」除了字面上的雨，更可能象徵什麼？",o:["人生中的風波與困境","一種漁夫的職業","春天的好天氣"],a:0,e:"披蓑走過煙雨，是眼前景，也是人生寫照。歷經烏臺詩案、貶居黃州的蘇軾，以「任平生」表示願意坦然面對一生的風雨。"},
+{l:"回首向來蕭瑟處，歸去，也無風雨也無晴",q:"「也無風雨也無晴」最接近什麼意思？",o:["風雨與晴朗都不再左右內心","天氣不好也不壞","沒有風雨，也沒有晴天"],a:0,e:"不是天氣變了，而是心不再被風雨與晴天牽動。這種不執著於順逆得失的態度，與莊子「齊物」泯除分別的想法相通。"}
+];
+const DOR=[
+{t:"元豐五年三月，沙湖道中遇雨：「也無風雨也無晴」"},
+{t:"元豐五年七月，夜遊赤壁：「而又何羨乎」"},
+{t:"晚年渡海北歸：「九死南荒吾不恨，茲遊奇絕冠平生」"}
+];
+const ZQ=[
+{l:"天地與我並生，而萬物與我為一",q:"莊子〈齊物論〉的這句話，與〈赤壁賦〉哪一句最相通？",o:["哀吾生之須臾","物與我皆無盡也","羨長江之無窮"],a:1,e:"兩者都跳出「人與萬物對立」的視角：人與天地本為一體，所以不必哀嘆自己渺小。"},
+{l:"自其變者而觀之，則天地曾不能以一瞬；自其不變者而觀之，則物與我皆無盡也",q:"莊子主張「以道觀之」，不被單一立場綁住。蘇軾這番話用的是什麼方法？",o:["換個角度看同一件事","勸客人及時行樂","批評客人的簫聲"],a:0,e:"同樣的水與月，從「變」看是短暫，從「不變」看是永恆。轉念的關鍵，不是事物改變，而是看事物的角度改變。"},
+{l:"且夫天地之間，物各有主，苟非吾之所有，雖一毫而莫取。惟江上之清風，與山間之明月，取之無禁，用之不竭",q:"這段話呈現蘇軾怎樣的心境？",o:["不執著占有，在自然中安頓自己","對現實不滿，消極逃避","羨慕周瑜的功業"],a:0,e:"不強求不屬於自己的，也不羨慕他人的；清風明月人人可享，這種不依賴外物的自在，正近於莊子「逍遙」的精神。蘇軾當時貶居黃州，轉念並非逃避，而是替心情找到安放之處。"}
+];
+const ZO=[
+{t:"客曰：「哀吾生之須臾，羨長江之無窮」"},
+{t:"蘇子曰：「自其變者而觀之……自其不變者而觀之……」"},
+{t:"蘇子曰：「而又何羨乎！」"}
+];
+const QS=[
+{l:"壬戌之秋，七月既望",q:"「既望」指農曆的哪一天？",o:["十五日","十六日","三十日"],a:1,e:"「望」是農曆十五、月圓之日；「既」是已經，既望便是過了望日，也就是十六。"},
+{l:"少焉，月出於東山之上",q:"「少焉」是什麼意思？",o:["很少的時候","不久","年少時"],a:1,e:"「少焉」即「不久」，「焉」是語尾助詞，月亮在不久之後升起。"},
+{l:"舉酒屬客",q:"這裡的「屬」是什麼意思？",o:["勸請、敬酒","屬於","種類"],a:0,e:"此處「屬」讀ㄓㄨˇ，意為勸請；蘇軾舉起酒杯，邀客人同飲。"},
+{l:"縱一葦之所如，凌萬頃之茫然",q:"「一葦」比喻什麼？",o:["一叢蘆葦","一葉小舟","一支船槳"],a:1,e:"以蘆葦的輕小，比喻江面上的一葉扁舟，讀來既輕盈又渺小。"}
+];
+const SORT=[
+{t:"逝者如斯",d:"流水不斷向前奔去",a:0,e:"水一直在流逝，從這個角度看是「變」。"},
+{t:"而未嘗往也",d:"江水長流，卻從未真正消失",a:1,e:"流走的是水，江卻永遠都在，是「不變」。"},
+{t:"盈虛者如彼",d:"月亮有圓有缺",a:0,e:"圓缺盈虧，是月亮「變」的一面。"},
+{t:"而卒莫消長也",d:"月亮終究沒有增減",a:1,e:"缺了又圓，月亮本身並無損益，是「不變」。"}
+];
+const ORD=[
+{t:"飲酒樂甚，扣舷而歌",k:"樂"},
+{t:"客有吹洞簫者，其聲嗚嗚然，如怨如慕",k:"悲"},
+{t:"蘇子曰：「客亦知夫水與月乎？」",k:"悟"},
+{t:"客喜而笑，洗盞更酌",k:"喜"}
+];
+let st=0,qi=0,done=0,seq=[],OC={},QL=[],QN=null;
+function prog(){$("#prog").textContent=[0,1,2,3,4].map(i=>i<st?"✦":"✧").join(" ")}
+function start(){st=0;qi=0;stage()}
+function stage(){
+  prog();
+  $("#story").innerHTML=st<5?`<b><i>${["一、舟行月下 · 字詞","二、水月之辯 · 哲理","三、心境流轉 · 結構","四、莊周蝶影 · 轉念","五、風雨平生 · 一生"][st]}</i></b><br>${STORY[st]}`:`<b><i>夢醒時分</i></b><br>天邊泛起薄光，舟影漸遠。蘇子的聲音像風一樣散開：「惟江上之清風，與山間之明月，耳得之而為聲，目遇之而成色，取之無禁，用之不竭。」你睜開眼，書頁仍攤在桌上，月光落在字裡行間，一片蝶影在紙上輕輕掠過。窗外不知何時下起細雨，你卻覺得心裡很靜。`;
+  if(st==0){QL=QS;QN=()=>{st=1;stage()};qi=0;quiz()}else if(st==1){seq=shuf(SORT.slice());qi=0;sortCard()}else if(st==2)order(ORD,"st=3;stage()","✦ 樂 → 悲 → 悟 → 喜：蘇軾由歡宴寫到哀感，再以水月之理化解，最後曠達而喜。","蝴蝶飛來","依文中情緒發展的先後順序，依序點選");else if(st==3){QL=ZQ;QN=()=>order(ZO,"st=4;stage()","✦ 執著 → 換角度 → 釋然：心結不是被壓下去，而是在轉換視角時自然鬆開。莊子教人跳出成見，蘇軾把這份智慧化為生活的曠達。","雨聲漸近","依蘇軾「轉念」的過程，依序點選");qi=0;quiz()}else if(st==4){QL=DQ;QN=()=>order(DOR,"st=5;stage()","✦ 雨中從容 → 水月釋然 → 南荒不悔：同一份曠達，在春雨、秋江到晚年渡海時，一再被他實踐。轉念不是一次完成，而是一生的功課。","醒來","依創作時間先後，依序點選");qi=0;quiz()}else end();
+}
+function quiz(){
+  const x=QL[qi];
+  $("#game").innerHTML=`<div class="d">第 ${qi+1} / ${QL.length} 題</div><div class="line">「${x.l}」</div><p style="text-align:center;margin:0 0 6px">${x.q}</p>${x.o.map((o,i)=>`<button class="opt" onclick="pick(${i},this)">${o}</button>`).join("")}<div class="fb" id="fb"></div><div id="nx"></div>`;
+}
+function pick(i,b){
+  const x=QL[qi];
+  if(i==x.a){document.querySelectorAll(".opt").forEach(o=>o.disabled=true);b.classList.add("ok");$("#fb").textContent="✦ "+x.e;
+    $("#nx").innerHTML=`<button class="btn" onclick="nextQ()">${qi<QL.length-1?"下一題":"繼續航行"}</button>`}
+  else{b.classList.add("no");b.disabled=true;$("#fb").textContent="再想一想，月光會給你線索。"}
+}
+function nextQ(){if(++qi<QL.length)quiz();else QN()}
+function sortCard(){
+  const x=seq[qi];
+  $("#game").innerHTML=`<div class="d">第 ${qi+1} / ${seq.length} 片星光 · 它說的是「變」還是「不變」？</div><div class="cardq">「${x.t}」</div><div class="d">${x.d}</div><div class="row"><button class="opt" onclick="sp(0,this)">變</button><button class="opt" onclick="sp(1,this)">不變</button></div><div class="fb" id="fb"></div><div id="nx"></div>`;
+}
+function sp(v,b){
+  const x=seq[qi];
+  if(v==x.a){document.querySelectorAll(".opt").forEach(o=>o.disabled=true);b.classList.add("ok");$("#fb").textContent="✦ "+x.e;
+    $("#nx").innerHTML=`<button class="btn" onclick="nextS()">${qi<seq.length-1?"收下星光":"繼續航行"}</button>`}
+  else{b.classList.add("no");b.disabled=true;$("#fb").textContent="換個角度看看：一個看流動，一個看本質。"}
+}
+function nextS(){if(++qi<seq.length)sortCard();else{st=2;stage()}}
+function order(L,go,msg,label,tip){
+  OC={n:L.length,go,msg,label};
+  seq=shuf(L.map((o,i)=>({...o,i})));done=0;
+  $("#game").innerHTML=`<div class="d">${tip}</div><div class="ord">${seq.map((o,j)=>`<button class="opt" id="o${j}" onclick="op(${j})">${o.t}</button>`).join("")}</div><div class="fb" id="fb"></div><div id="nx"></div>`;
+}
+function op(j){
+  const o=seq[j],b=$("#o"+j);
+  if(o.i==done){done++;b.classList.add("ok");b.disabled=true;b.insertAdjacentHTML("beforeend",`<span class="n">${done}</span>`);
+    if(done==OC.n){$("#fb").textContent=OC.msg;$("#nx").innerHTML=`<button class="btn" onclick="${OC.go}">${OC.label}</button>`}
+    else $("#fb").textContent="";
+  }else{b.classList.remove("shake");void b.offsetWidth;b.classList.add("shake");$("#fb").textContent="這一幕似乎還不是此刻的心情。"}
+}
+function end(){
+  $("#prog").textContent="✦ ✦ ✦ ✦ ✦";
+  $("#game").innerHTML=`<div class="line">夢境通關</div><p class="recap">你今晚學到：<br>① 〈赤壁賦〉的字詞：既望、少焉、屬、一葦<br>② 蘇軾的哲理：自變者觀之與自不變者觀之<br>③ 全文結構：樂、悲、悟、喜<br>④ 莊子與蘇軾：齊物、以道觀之、逍遙，換個角度，心也跟著寬了<br>⑤ 蘇軾一生：從〈定風波〉的雨中、〈赤壁賦〉的江上到晚年南荒，轉念是一生的功課</p><button class="btn" onclick="start()">再入一次夢</button>`;
+}
+start();
+</script>
+</body>
+</html>
